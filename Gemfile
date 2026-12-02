@@ -35,7 +35,8 @@ gem "bootsnap", require: false
 gem "quickbooks-ruby", "~> 1.0" # 2.x moves to oauth2 2.x; revisit separately
 gem "rexml"
 gem "lograge"
-# Also in development: the deploy runner installs only that group and loads whenever/capistrano from the Capfile.
+# Also in development: the deploy runner installs only that group and loads these from the Capfile.
+gem "rollbar", groups: %i[default development]
 gem "whenever", require: false, groups: %i[default development]
 
 group :development, :test do
@@ -56,7 +57,7 @@ group :development do
   gem "capistrano-rails", "~> 1.6", require: false
   gem "capistrano-rbenv", "~> 2.2", require: false
   gem "capistrano-bundler", "~> 2.0", require: false
-  gem "capistrano-hgpacker", github: "mercuryanalytics/capistrano-hgpacker", tag: "v0.9.1", require: false
+  gem "capistrano-hgpacker", github: "mercuryanalytics/capistrano-hgpacker", tag: "v0.12.1", require: false
   gem "ed25519", ">= 1.2", "< 2.0"
   gem "bcrypt_pbkdf", ">= 1.0", "< 2.0"
 
