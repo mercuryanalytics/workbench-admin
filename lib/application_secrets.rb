@@ -16,6 +16,8 @@ module ApplicationSecrets
   def petasos_database_url = credentials.dig(:databases, :petasos)
   def thoth_database_url = credentials.dig(:databases, :thoth)
 
+  def rollbar_access_token = credentials.dig(:rollbar, :access_token)
+
   # The same SES block petasos uses.
   def smtp_host = credentials.dig(:smtp, :host)
   def smtp_port = credentials.dig(:smtp, :port)

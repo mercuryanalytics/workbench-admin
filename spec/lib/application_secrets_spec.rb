@@ -18,6 +18,7 @@ RSpec.describe ApplicationSecrets do
     intuit_realm_id: %i[intuit realm_id],
     petasos_database_url: %i[databases petasos],
     thoth_database_url: %i[databases thoth],
+    rollbar_access_token: %i[rollbar access_token],
     smtp_host: %i[smtp host],
     smtp_port: %i[smtp port],
     smtp_username: %i[smtp username],
